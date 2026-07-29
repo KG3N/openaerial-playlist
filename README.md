@@ -11,7 +11,7 @@ without a token. Write access stays restricted to the owner.
 Raw URL (the stable one — do **not** use the `/blob/` link, it serves HTML):
 
 ```
-https://raw.githubusercontent.com/<user>/openaerial-playlist/main/svg_local.m3u
+https://raw.githubusercontent.com/KG3N/openaerial-playlist/main/svg_local.m3u
 ```
 
 ## Why this repo exists
