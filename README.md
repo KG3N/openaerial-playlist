@@ -1,14 +1,14 @@
 # openaerial-playlist
 
-Live channel list for the OpenAerial app. **Public by necessity** — the app
+Live channel list for the OpenAerial app. **Public by necessity** - the app
 fetches the raw file with no authentication, so this repo must be readable
 without a token. Write access stays restricted to the owner.
 
 ## The file
 
-`svg_local.m3u` — St. Vincent and the Grenadines TV and radio.
+`svg_local.m3u` - St. Vincent and the Grenadines TV and radio.
 
-Raw URL (the stable one — do **not** use the `/blob/` link, it serves HTML):
+Raw URL (the stable one - do **not** use the `/blob/` link, it serves HTML):
 
 ```
 https://raw.githubusercontent.com/KG3N/openaerial-playlist/main/svg_local.m3u
@@ -44,12 +44,12 @@ immediately on pull-to-refresh.
 
 Beyond standard `#EXTINF`, the app understands:
 
-- `tvg-kind="tv"` / `"radio"` — which tab the entry appears under.
-- `tvg-uuid="..."` — radio-browser station UUID. Stable across CDN moves; the
+- `tvg-kind="tv"` / `"radio"` - which tab the entry appears under.
+- `tvg-uuid="..."` - radio-browser station UUID. Stable across CDN moves; the
   app resolves it at load and adopts the current URL, keeping the URL written
   here as a fallback.
-- `#EXTALT:<url>` — an extra fallback URL, tried if the one above it fails.
-- `#EXTVLCOPT:http-referrer=` / `http-user-agent=` — per-stream request headers,
+- `#EXTALT:<url>` - an extra fallback URL, tried if the one above it fails.
+- `#EXTVLCOPT:http-referrer=` / `http-user-agent=` - per-stream request headers,
   required by some CDNs.
 
 ## Caution
