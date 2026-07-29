@@ -1,0 +1,67 @@
+#EXTM3U
+# St. Vincent and the Grenadines - locally operated broadcast feeds.
+#
+# Bundled with the app because the public TV index carries only one VC entry.
+# Every URL is the stream the station itself publishes. Each was independently
+# opened and read (not merely listed) on 2026-07-29.
+#
+# Attributes used here:
+#   tvg-kind   tv | radio, selects which tab the entry appears under.
+#   tvg-uuid   radio-browser station UUID. Stable across CDN moves. At load the
+#              app resolves these in one batch request and adopts the current
+#              URL, demoting the URL below to a fallback. That makes these
+#              entries self-updating: if a station relocates, the directory is
+#              corrected and the app follows with no rebuild.
+#   #EXTALT:   additional fallback URL, tried if the one above it fails.
+#
+# Entries with no tvg-uuid (the two TV services, Praise FM) are not carried by
+# the directory, so they remain static and would need manual re-capture if they
+# move. See the remote-override notes in the project README for the general fix.
+
+# ---------------------------------------------------------------- television
+#EXTINF:-1 tvg-id="PraiseTV.vc" tvg-kind="tv" tvg-country="VC" group-title="St. Vincent (local)",Praise TV SVG
+#EXTVLCOPT:http-referrer=https://player.viloud.tv/
+https://vz-87e080c3-d58.b-cdn.net/5ab25cdd-c4ba-4b2b-9a05-e07b1f0420d8/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SVGTV.vc" tvg-kind="tv" tvg-country="VC" tvg-logo="https://i.imgur.com/fGLz34S.png" group-title="St. Vincent (local)",SVG TV [geo-blocked outside VC]
+https://customer-1drvoydzrkhpnbh4.cloudflarestream.com/64f76b07446d5d8801c4b9f6192ac79b/manifest/video.m3u8
+
+# --------------------------------------------------------------------- radio
+#EXTINF:-1 tvg-id="NBCRadio.vc" tvg-uuid="0a1a6a32-2597-4c29-a3b3-93a50e060d72" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",NBC Radio SVG 107.5
+https://us1.carihost.com:2020/stream/NBCSVG/
+
+#EXTINF:-1 tvg-id="WEFM.vc" tvg-uuid="c90dfa45-c8bb-4994-9ca8-45afd01ea737" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",WE FM 99.9
+https://video1.getstreamhosting.com:2000/stream/8260
+
+#EXTINF:-1 tvg-id="StarFM.vc" tvg-uuid="96217456-0601-11e8-ae97-52543be04c81" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Star FM 98.3 / 104.7 Kingstown
+http://starradio.serverroom.net:6688/
+
+#EXTINF:-1 tvg-id="Hot97.vc" tvg-uuid="af5f4e87-fff0-43c3-b6af-706dc721bf5f" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Hot 97.1 FM SVG
+https://usa7.fastcast4u.com/proxy/hot97svg?mp=/1
+
+#EXTINF:-1 tvg-id="Boom.vc" tvg-uuid="7ad2a622-77db-4341-bd9e-45587ee42abd" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Boom SVG 106.9
+https://streaming.shoutcast.com/boom106-9
+
+#EXTINF:-1 tvg-id="Magic1037.vc" tvg-uuid="5db451df-eca7-4af5-8633-3402f41b3188" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Magic 103.7 FM SVG
+https://video1.getstreamhosting.com:8388/stream
+
+#EXTINF:-1 tvg-id="OldSchool941.vc" tvg-uuid="76025416-742b-443e-bf73-10fb5201b411" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Old School 94.1 FM
+https://ec3.yesstreaming.net:4245/stream
+
+#EXTINF:-1 tvg-id="NiceRadio.vc" tvg-uuid="6631dff8-fb82-4337-a12d-fff0c4347402" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Nice Radio SVG
+http://us1.carihost.com:8380/stream
+
+#EXTINF:-1 tvg-id="PraiseFM.vc" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Praise FM 105.7
+https://s5.myradiostream.com:42686/;stream
+
+#EXTINF:-1 tvg-id="SVGWest.vc" tvg-uuid="805561cb-0ce5-4905-ab01-a9298529ed43" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",SVG West Radio
+https://stream.zeno.fm/5ugy5k31qf9uv
+
+#EXTINF:-1 tvg-id="SweetRadio.vc" tvg-uuid="824710e9-db6b-4370-9ed5-50ce5ecffb1c" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Sweet Radio SVG
+https://streaming.radio.co/sdf4651481/listen
+
+#EXTINF:-1 tvg-id="CaribbeanLove.vc" tvg-uuid="f0163433-5872-4244-81e9-0d4d51cef913" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Caribbean Love Radio
+https://radio.sttreams.cc/listen/cariloveradio/radio.mp3
+
+#EXTINF:-1 tvg-id="Reggae141.vc" tvg-uuid="963d1cb1-0601-11e8-ae97-52543be04c81" tvg-kind="radio" tvg-country="VC" group-title="St. Vincent (local)",Reggae141
+http://hestia2.cdnstream.com/1301_128
