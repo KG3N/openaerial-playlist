@@ -14,14 +14,17 @@
 #              corrected and the app follows with no rebuild.
 #   #EXTALT:   additional fallback URL, tried if the one above it fails.
 #
-# Entries with no tvg-uuid (the two TV services, Praise FM) are not carried by
+# Entries with no tvg-uuid (SVG TV, Praise FM) are not carried by
 # the directory, so they remain static and would need manual re-capture if they
 # move. See the remote-override notes in the project README for the general fix.
 
 # ---------------------------------------------------------------- television
-#EXTINF:-1 tvg-id="PraiseTV.vc" tvg-kind="tv" tvg-country="VC" group-title="St. Vincent (local)",Praise TV SVG
-#EXTVLCOPT:http-referrer=https://player.viloud.tv/
-https://vz-87e080c3-d58.b-cdn.net/5ab25cdd-c4ba-4b2b-9a05-e07b1f0420d8/playlist.m3u8
+# Praise TV SVG - removed 2026-10-22: offline at source. The station's own
+# player (praise1057svg.com/sermon-series/, Viloud channel
+# ae9a0cf6d064ee5ea2b15451f3106754) shows "Stream not found", and the last
+# Bunny CDN manifest returns 403. To restore, capture the new .m3u8 from that
+# player and re-add the entry with tvg-id "PraiseTV.vc", tvg-kind "tv" and
+# an http-referrer of https://player.viloud.tv/ (via #EXTVLCOPT).
 
 #EXTINF:-1 tvg-id="SVGTV.vc" tvg-kind="tv" tvg-country="VC" tvg-logo="https://i.imgur.com/fGLz34S.png" group-title="St. Vincent (local)",SVG TV [geo-blocked outside VC]
 https://customer-1drvoydzrkhpnbh4.cloudflarestream.com/64f76b07446d5d8801c4b9f6192ac79b/manifest/video.m3u8

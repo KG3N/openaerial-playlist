@@ -24,11 +24,15 @@ Three entries cannot self-heal, because no directory carries them:
 
 | Entry | Why it is fixed in place |
 |---|---|
-| Praise TV SVG | Viloud player exposes no fetchable API; the manifest URL is produced by JavaScript |
+| Praise TV SVG | Viloud player exposes no fetchable API; the manifest URL is produced by JavaScript. **Removed 2026-10-22: offline at source** (see the comment in the file for how to restore it) |
 | SVG TV | Cloudflare Stream, not indexed anywhere |
 | Praise FM 105.7 | Found by hand; absent from radio-browser |
 
 Editing this file is how those get fixed without rebuilding the app.
+
+From app version 1.0.1 this file **replaces** the bundled copy whenever it can be
+fetched, so removing an entry here removes it from the app too. (1.0.0 merged
+the two lists, so a removed entry kept showing from the bundled copy.)
 
 ## Fixing a dead stream
 
@@ -38,7 +42,7 @@ Editing this file is how those get fixed without rebuilding the app.
 4. Edit the entry here and commit.
 
 Installs pick the change up within 12 hours (the app's cache TTL), or
-immediately on pull-to-refresh.
+immediately when the user taps Refresh (after GitHub's ~5 minute CDN cache).
 
 ## Format notes
 
