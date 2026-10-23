@@ -1,0 +1,15 @@
+# OpenAerial withdrawals - channels removed from the app's built-in lists.
+#
+# Read by app 1.1.0 and later at most every 12 hours. An entry takes effect on
+# every install without an app update. It applies to the region TV list
+# (iptv-org), the radio directory (radio-browser) and the curated list in
+# svg_local.m3u. Playlists users add themselves are not affected.
+#
+# One entry per line, any of:
+#   - a stream URL, exactly as listed      https://example.com/live/index.m3u8
+#   - a tvg-id                              ExampleTV.us
+#   - a radio-browser station UUID          0a1a6a32-2597-4c29-a3b3-93a50e060d72
+# Anything after # is a comment. Keep a note of who asked and when, e.g.
+#   ExampleTV.us   # takedown request from Example Broadcasting, 2026-11-02
+#
+# Process: see the "Content and takedowns" page, kg3n.com/openaerial/content/

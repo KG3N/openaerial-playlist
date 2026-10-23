@@ -44,6 +44,18 @@ the two lists, so a removed entry kept showing from the bundled copy.)
 Installs pick the change up within 12 hours (the app's cache TTL), or
 immediately when the user taps Refresh (after GitHub's ~5 minute CDN cache).
 
+## Withdrawing a channel (blocklist.txt)
+
+`blocklist.txt` lists channels removed from the app's built-in lists, for
+example after a takedown request. App 1.1.0 and later read it at most every
+12 hours, so a withdrawal reaches every install without an app update.
+
+One entry per line - a stream URL, a `tvg-id`, or a radio-browser station
+UUID - with `#` for comments. Note who asked and when. It covers the region
+TV list (iptv-org), the radio directory (radio-browser) and `svg_local.m3u`;
+playlists users add themselves are not affected. The public process is at
+https://kg3n.com/openaerial/content/.
+
 ## Format notes
 
 Beyond standard `#EXTINF`, the app understands:
